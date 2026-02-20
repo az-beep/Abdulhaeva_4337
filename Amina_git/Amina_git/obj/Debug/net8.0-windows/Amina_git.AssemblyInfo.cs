@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Amina_git")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd7a802b1872149ecff6433fec663201ba239971")]
 [assembly: System.Reflection.AssemblyProductAttribute("Amina_git")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Amina_git")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

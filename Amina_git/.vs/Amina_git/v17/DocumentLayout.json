@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0418\u0421\u0420\u041F\u041E\\Abdulhaeva_4337\\Amina_git\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{84656341-5DA2-416D-A4AD-5A0D03A053AB}|Amina_git\\Amina_git.csproj|c:\\users\\user\\desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0438\u0441\u0440\u043F\u043E\\abdulhaeva_4337\\amina_git\\amina_git\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{84656341-5DA2-416D-A4AD-5A0D03A053AB}|Amina_git\\Amina_git.csproj|solutionrelative:amina_git\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{84656341-5DA2-416D-A4AD-5A0D03A053AB}|Amina_git\\Amina_git.csproj|c:\\users\\user\\desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0438\u0441\u0440\u043F\u043E\\abdulhaeva_4337\\amina_git\\amina_git\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{84656341-5DA2-416D-A4AD-5A0D03A053AB}|Amina_git\\Amina_git.csproj|solutionrelative:amina_git\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
@@ -23,6 +27,18 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Window1.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0418\u0421\u0420\u041F\u041E\\Abdulhaeva_4337\\Amina_git\\Amina_git\\Window1.xaml",
+              "RelativeDocumentMoniker": "Amina_git\\Window1.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0418\u0421\u0420\u041F\u041E\\Abdulhaeva_4337\\Amina_git\\Amina_git\\Window1.xaml",
+              "RelativeToolTip": "Amina_git\\Window1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-20T12:39:43.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0418\u0421\u0420\u041F\u041E\\Abdulhaeva_4337\\Amina_git\\Amina_git\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Amina_git\\MainWindow.xaml",
@@ -34,7 +50,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0418\u0421\u0420\u041F\u041E\\Abdulhaeva_4337\\Amina_git\\Amina_git\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "Amina_git\\MainWindow.xaml.cs",
@@ -42,8 +58,7 @@
               "RelativeToolTip": "Amina_git\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T12:34:43.114Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-20T12:34:43.114Z"
             }
           ]
         }
