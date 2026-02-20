@@ -7,7 +7,7 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <TextBlock Text="Это кнопка"/>
-        <Button Height="50" Width="100" Content="Button" Background="Blue"/>
+        <TextBlock Text="Это кнопка" />
+        <Button Height="50" Width="100" Content="Button" Background="Blue" Click="Button_Click"/>
     </Grid>
 </Window>
